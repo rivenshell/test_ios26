@@ -10,12 +10,20 @@ import SwiftUI
 struct ContentView: View {
     var body: some View {
         VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+            HStack {
+                Text ("Here I will Test the limits of liquid glass")
+                    .padding()
+                Image(systemName: "globe")
+                    .imageScale(.large)
+                    .foregroundStyle(.tint)
+                Text("Hello, world!")
+                    .padding()
+            }
+            .padding()
+            
+            // add nav contents here
+            Text ("Testing where it would be good")
         }
-        .padding()
     }
 }
 

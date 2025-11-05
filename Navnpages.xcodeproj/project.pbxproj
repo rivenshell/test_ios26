@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		BE9E8B8C2EBAD81A008E5E62 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE9E8B8B2EBAD813008E5E62 /* OnboardingView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		BE7C27032EAE953800D7CA60 /* Navnpages.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Navnpages.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BE9E8B8B2EBAD813008E5E62 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -34,6 +39,7 @@
 			children = (
 				BE7C27052EAE953800D7CA60 /* Navnpages */,
 				BE7C27042EAE953800D7CA60 /* Products */,
+				BE9E8B8B2EBAD813008E5E62 /* OnboardingView.swift */,
 			);
 			sourceTree = "<group>";
 		};
@@ -119,6 +125,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BE9E8B8C2EBAD81A008E5E62 /* OnboardingView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
